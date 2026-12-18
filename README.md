@@ -46,6 +46,7 @@ also:       Making tech content on YouTube 🎥
 
 | Project | Description | Stack |
 |---|---|---|
+| 🧪 **Examination Management Portal (EMP)** | Role-based examination management system featuring examiner approval, slot booking, evaluation and result management. | `Python` `Flask` `SQLite` `Jinja2` `Bootstrap` `Docker` |
 | 🥾 **Trekking Management Application** | Web app to manage treks — bookings, participants, and trip records | `Flask` `Jinja2` `Bootstrap` `SQLite` |
 | 📊 **BDM Capstone Project** | Sales & revenue analysis for a stationery retail business — identifying high/low performing products and weekly revenue trends from primary business data | `Excel` `Python` |
 | 🤖 **Data Analyst Agent API** | Intelligent data processing & natural-language Q&A system over data | `FastAPI` |
